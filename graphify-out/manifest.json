@@ -1,0 +1,26 @@
+{
+  "README.md": {
+    "mtime": 1796958580.1551173,
+    "seen": 1796958591.5648167,
+    "ast_hash": "d5341d93e9eb0f6783866425e124a397",
+    "semantic_hash": ""
+  },
+  "SKILL.md": {
+    "mtime": 1796958580.1551173,
+    "seen": 1796958591.5648224,
+    "ast_hash": "500fdf4cab4ed8cdb38cf62e11124151",
+    "semantic_hash": ""
+  },
+  "references/patterns.md": {
+    "mtime": 1796958580.1551173,
+    "seen": 1796958591.5648248,
+    "ast_hash": "3f8bba2f03b44d96d5fb4acb2fa8f65f",
+    "semantic_hash": ""
+  },
+  "references/templates.md": {
+    "mtime": 1796958580.1560237,
+    "seen": 1796958591.564826,
+    "ast_hash": "217982cf994dd1715154c2f84c3c8222",
+    "semantic_hash": ""
+  }
+}
